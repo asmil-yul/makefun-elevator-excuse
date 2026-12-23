@@ -48,4 +48,4 @@ mkdirSync(outputDir, { recursive: true });
 writeFileSync(join(outputDir, "entry.txt"), ENTRY + "\n", "utf8");
 
 console.log(ENTRY);
-console.log(`(${ENTRY.length} chars, grape candy firmly declined, floor 9 can wait)`);
+console.log(`(${ENTRY.length} chars, grape candy absolutely declined, floor 9 can wait)`);
