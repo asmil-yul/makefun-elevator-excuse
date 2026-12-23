@@ -14,6 +14,8 @@
 // elevator would confess to, and the refusal to taste like
 // grape candy all the way to floor 9 lands late, as the
 // machine's petty dignity rather than a comedian's setup.
+// The dignity is the joke: a lift with standards, stranded
+// on principle between floors until the flavour fades.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -46,4 +48,4 @@ mkdirSync(outputDir, { recursive: true });
 writeFileSync(join(outputDir, "entry.txt"), ENTRY + "\n", "utf8");
 
 console.log(ENTRY);
-console.log(`(${ENTRY.length} chars, grape candy declined, floor 9 can wait)`);
+console.log(`(${ENTRY.length} chars, grape candy firmly declined, floor 9 can wait)`);
